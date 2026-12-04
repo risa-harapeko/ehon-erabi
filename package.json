@@ -7,10 +7,11 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "books:import": "node scripts/csv-to-books.mjs"
   },
   "dependencies": {
-    "@dnd-kit/core": "^6.3.1",
+    "@vercel/analytics": "^2.0.1",
     "autoprefixer": "10.4.15",
     "lucide-react": "^0.446.0",
     "next": "^15.5.29",
