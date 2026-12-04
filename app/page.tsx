@@ -1,5 +1,5 @@
-import { ChatScreen } from '@/components/chat/chat-screen';
+import { RecommendScreen } from '@/components/recommend/recommend-screen';
 
 export default function Home() {
-  return <ChatScreen />;
+  return <RecommendScreen />;
 }
